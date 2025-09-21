@@ -1,0 +1,251 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* CSS Variables untuk Palet Warna */
+:root {
+    --navy: #0A192F;          /* Warna utama background */
+    --silver: #BDC3C7;        /* Warna teks sekunder / border */
+    --cyan: #00EAD3;          /* Warna aksen untuk tombol & highlight */
+    --cosmic-latte: #FFF8E7;   /* Warna teks utama yang lembut */
+    --light-navy: #172A45;    /* Warna untuk card/panel */
+    --font-primary: 'Poppins', sans-serif;
+}
+
+/* Global Reset & Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--navy);
+    color: var(--cosmic-latte);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(10, 25, 47, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--light-navy);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar nav ul li {
+    margin-left: 25px;
+}
+
+.navbar nav ul li a {
+    color: var(--cosmic-latte);
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.navbar nav ul li a:hover {
+    color: var(--cyan);
+}
+
+.cta-button {
+    background-color: transparent;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    padding: 8px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: rgba(0, 234, 211, 0.1);
+    color: var(--cyan);
+}
+
+/* Hero Section */
+#hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(10, 25, 47, 0.5), var(--navy)), url('https://www.toptal.com/designers/subtlepatterns/uploads/double-bubble-outline.png');
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #FFFFFF;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+    color: var(--silver);
+}
+
+.cta-button-main {
+    background-color: var(--cyan);
+    color: var(--navy);
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: 2px solid var(--cyan);
+}
+
+.cta-button-main:hover {
+    background-color: transparent;
+    color: var(--cyan);
+}
+
+/* General Section Styling */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #FFFFFF;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--cyan);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Services Section */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background-color: var(--light-navy);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #233554;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service-card h3 {
+    color: var(--cyan);
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--silver);
+}
+
+/* Portfolio Section */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.portfolio-item {
+    background-color: var(--light-navy);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #233554;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.portfolio-item h4 {
+    margin-top: 20px;
+    color: var(--cosmic-latte);
+}
+
+.portfolio-item p {
+    padding: 0 20px 20px;
+    color: var(--silver);
+}
+
+/* About & Contact Section */
+#about, #contact {
+    text-align: center;
+    background-color: var(--light-navy);
+}
+
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--silver);
+    font-size: 1.1rem;
+}
+
+#contact p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: var(--silver);
+}
+
+/* Footer */
+footer {
+    background-color: #061221;
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid var(--light-navy);
+}
+
+footer p {
+    color: var(--silver);
+    font-size: 0.9rem;
+}
